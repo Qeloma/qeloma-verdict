@@ -1,0 +1,6 @@
+{
+  "name": "QelomaVerdict",
+  "description": "Embeddable decision and reasoning-receipt engine providing the infrastructure EU AI Act Articles 12-14 require.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
